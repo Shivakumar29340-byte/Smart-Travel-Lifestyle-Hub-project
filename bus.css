@@ -1,0 +1,100 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f4f4;
+}
+
+header{
+background:#0066cc;
+color:white;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.search-box{
+background:white;
+width:90%;
+max-width:900px;
+margin:30px auto;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,.2);
+}
+
+.search-box h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+.search-box form{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:15px;
+}
+
+input,select{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+padding:10px;
+background:#28a745;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.bus-list{
+width:90%;
+margin:30px auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.bus-card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,.2);
+text-align:center;
+}
+
+.bus-card h2{
+color:#0066cc;
+margin-bottom:10px;
+}
+
+.bus-card p{
+margin:8px 0;
+}
+
+.bus-card h3{
+color:green;
+margin:15px 0;
+}
+
+.bus-card a{
+display:inline-block;
+padding:10px 20px;
+background:#ff9800;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}

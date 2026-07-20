@@ -1,0 +1,69 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#e9ecef;
+}
+
+.ticket{
+    width:600px;
+    max-width:95%;
+    margin:40px auto;
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.ticket h1{
+    text-align:center;
+    color:#0066cc;
+}
+
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+}
+
+table td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+}
+
+.qr{
+    text-align:center;
+    margin:20px 0;
+}
+
+.qr img{
+    width:150px;
+    height:150px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#28a745;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:15px;
+    font-size:16px;
+}
+
+.home-btn{
+    display:block;
+    text-align:center;
+    margin-top:15px;
+    background:#0066cc;
+    color:white;
+    padding:12px;
+    text-decoration:none;
+    border-radius:5px;
+}

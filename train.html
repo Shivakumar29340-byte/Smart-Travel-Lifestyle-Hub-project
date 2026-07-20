@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Train Ticket Booking</title>
+    <link rel="stylesheet" href="css/train.css">
+</head>
+<body>
+
+<header>
+    <h2>🚆 Smart Travel Lifestyle Hub</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="bus.html">Bus</a>
+        <a href="flight.html">Flight</a>
+        <a href="hotel.html">Hotel</a>
+    </nav>
+</header>
+
+<section class="search-box">
+    <h1>Train Ticket Booking</h1>
+
+    <form>
+        <input type="text" placeholder="From Station" required>
+        <input type="text" placeholder="To Station" required>
+        <input type="date" required>
+
+        <select required>
+            <option>Select Class</option>
+            <option>Sleeper (SL)</option>
+            <option>3AC</option>
+            <option>2AC</option>
+            <option>1AC</option>
+        </select>
+
+        <button type="submit">Search Trains</button>
+    </form>
+</section>
+
+<section class="train-list">
+
+    <div class="train-card">
+        <h2>Shatabdi Express</h2>
+        <p>Bangalore → Mysore</p>
+        <p>Departure: 06:00 AM</p>
+        <p>Arrival: 08:00 AM</p>
+        <p>Class: Chair Car</p>
+        <h3>₹450</h3>
+        <a href="payment.html">Book Now</a>
+    </div>
+
+    <div class="train-card">
+        <h2>Rajdhani Express</h2>
+        <p>Bangalore → New Delhi</p>
+        <p>Departure: 08:30 PM</p>
+        <p>Arrival: 06:15 AM</p>
+        <p>Class: 3AC</p>
+        <h3>₹2,150</h3>
+        <a href="payment.html">Book Now</a>
+    </div>
+
+    <div class="train-card">
+        <h2>Vande Bharat Express</h2>
+        <p>Bangalore → Chennai</p>
+        <p>Departure: 05:50 AM</p>
+        <p>Arrival: 10:30 AM</p>
+        <p>Class: Executive Chair Car</p>
+        <h3>₹1,250</h3>
+        <a href="payment.html">Book Now</a>
+    </div>
+
+</section>
+
+</body>
+</html>

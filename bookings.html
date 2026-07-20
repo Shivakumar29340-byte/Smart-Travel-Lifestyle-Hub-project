@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Bookings</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>🛠 Admin Panel</h2>
+
+    <a href="dashboard.html">Dashboard</a>
+    <a href="users.html">Manage Users</a>
+    <a href="bookings.html">Manage Bookings</a>
+    <a href="reports.html">Reports</a>
+    <a href="../index.html">Website</a>
+    <a href="../login.html">Logout</a>
+</div>
+
+<div class="main">
+
+    <h1>Manage Bookings</h1>
+
+    <input type="text" placeholder="Search Booking ID or Passenger Name">
+
+    <table>
+        <tr>
+            <th>Booking ID</th>
+            <th>Passenger</th>
+            <th>Service</th>
+            <th>From</th>
+            <th>To</th>
+            <th>Date</th>
+            <th>Amount</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+
+        <tr>
+            <td>BK1001</td>
+            <td>Shiva M</td>
+            <td>Flight</td>
+            <td>Bangalore</td>
+            <td>Delhi</td>
+            <td>20-Jul-2026</td>
+            <td>₹4,999</td>
+            <td>Confirmed</td>
+            <td>
+                <button class="edit">View</button>
+                <button class="delete">Cancel</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>BK1002</td>
+            <td>Rahul</td>
+            <td>Hotel</td>
+            <td>-</td>
+            <td>Goa</td>
+            <td>22-Jul-2026</td>
+            <td>₹6,500</td>
+            <td>Confirmed</td>
+            <td>
+                <button class="edit">View</button>
+                <button class="delete">Cancel</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>BK1003</td>
+            <td>Priya</td>
+            <td>Bus</td>
+            <td>Bangalore</td>
+            <td>Mysore</td>
+            <td>25-Jul-2026</td>
+            <td>₹450</td>
+            <td>Completed</td>
+            <td>
+                <button class="edit">View</button>
+                <button class="delete">Delete</button>
+            </td>
+        </tr>
+
+    </table>
+
+</div>
+
+</body>
+</html>
